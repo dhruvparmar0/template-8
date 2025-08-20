@@ -10,6 +10,30 @@ import { CgMenuLeft } from 'react-icons/cg'
 import { SlCallOut } from 'react-icons/sl'
 import menuData from '../../settings/site_setting_offline.json'
 
+// Define proper types for menu data
+interface MenuItem {
+  label: string;
+  url?: string;
+}
+
+interface MenuSection {
+  title: string;
+  items: MenuItem[];
+}
+
+interface MenuCategory {
+  label: string;
+  url?: string;
+  subcategories?: MenuSection[];
+}
+
+interface MenuData {
+  mainMenu?: MenuCategory[];
+}
+
+// Type assertion for imported JSON data
+const typedMenuData = menuData as MenuData;
+
 const Header = () => {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [activeMobileSubmenu, setActiveMobileSubmenu] = useState<string | null>(null);
@@ -157,7 +181,7 @@ const Header = () => {
           {/* Desktop View */}
           <div className="hidden lg:flex justify-between lg:gap-40 xl:gap-0 items-center font-jost">
             <nav className="flex space-x-6">
-              {menuData.mainMenu?.map((menu, menuIndex) => (
+              {typedMenuData.mainMenu?.map((menu, menuIndex) => (
                 <div
                   key={menuIndex}
                   className="group font-jost"
@@ -179,11 +203,11 @@ const Header = () => {
                       onMouseLeave={handleMegaMenuLeave}
                     >
                       <div className="grid grid-cols-4 gap-4">
-                        {menu.subcategories.map((section: any, subIndex: number) => (
+                        {menu.subcategories.map((section: MenuSection, subIndex: number) => (
                           <div key={subIndex} className="min-w-[160px]">
                             <h4 className="text-base font-semibold text-gray-900 mb-3 uppercase">{section.title}</h4>
                             <ul className="space-y-2">
-                              {section.items.map((item: any, idx: number) => (
+                              {section.items.map((item: MenuItem, idx: number) => (
                                 <li key={idx}>
                                   <div className="text-sm text-gray-600 hover:text-black block transition-all duration-200 cursor-pointer">
                                     {item.label}
@@ -233,7 +257,6 @@ const Header = () => {
           </div>
 
           {/* Mobile Menu Overlay */}
-          {/* {isMobileMenuOpen && ( */}
           <div className={isMobileMenuOpen ? `fixed inset-0 bg-black/30 z-[100] lg:hidden  transition-transform duration-500` : ""} >
             {/* Main Mobile Menu */}
             <div className={`fixed inset-y-0 left-0 w-full max-w-[300px] bg-white flex flex-col z-[101] shadow-xl  transition-transform duration-500 ease-in-out ${isMobileMenuOpen ? "" : "-translate-x-full"}`}
@@ -249,7 +272,7 @@ const Header = () => {
               {/* Scrollable Menu Items */}
               <div className="flex-1 overflow-y-auto">
                 <div className="divide-y">
-                  {menuData.mainMenu?.map((menu, menuIndex) => (
+                  {typedMenuData.mainMenu?.map((menu, menuIndex) => (
                     <div key={menuIndex}>
                       {menu.subcategories ? (
                         <div className="group">
@@ -303,7 +326,6 @@ const Header = () => {
             </div>
 
             {/* Engagement Ring Submenu */}
-            {/* {activeMobileSubmenu && ( */}
             <div className={activeMobileSubmenu ? "fixed inset-y-0 left-0 w-full max-w-[300px] bg-white z-[101]" : "hidden"}>
               <div className={`flex flex-col shadow-xl transition-transform duration-300 translate-x-0 ${activeMobileSubmenu ? "" : "-translate-x-full"}`}>
                 {/* Submenu Header */}
@@ -319,15 +341,15 @@ const Header = () => {
 
                 {/* Scrollable Submenu Items */}
                 <div className="flex-1 overflow-y-auto">
-                  {menuData.mainMenu
+                  {typedMenuData.mainMenu
                     ?.find(menu => menu.label === activeMobileSubmenu)
-                    ?.subcategories?.map((section: any, sectionIndex: number) => (
+                    ?.subcategories?.map((section: MenuSection, sectionIndex: number) => (
                       <div key={sectionIndex} className="border-b">
                         <h3 className="px-6 py-3 font-medium uppercase bg-gray-50">
                           {section.title}
                         </h3>
                         <ul>
-                          {section.items.map((item: any, itemIndex: number) => (
+                          {section.items.map((item: MenuItem, itemIndex: number) => (
                             <li key={itemIndex} className="border-b last:border-b-0">
                               <div className="block py-3 px-6 text-gray-600 hover:text-black cursor-pointer transition-all duration-200">
                                 {item.label}
@@ -340,9 +362,7 @@ const Header = () => {
                 </div>
               </div>
             </div>
-            {/* )} */}
           </div>
-          {/* )} */}
         </div>
       </div>
     </header>

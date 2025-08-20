@@ -1,5 +1,5 @@
 'use client'
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useCallback } from 'react';
 import Image from 'next/image';
 import { FiArrowRight } from 'react-icons/fi';
 import { GrLinkNext, GrLinkPrevious } from 'react-icons/gr';
@@ -16,22 +16,22 @@ interface CarouselProps {
 const Carousel: React.FC<CarouselProps> = ({ images, autoPlayInterval = 5000 }) => {
   const [currentSlide, setCurrentSlide] = useState(0);
 
-  // Auto-play functionality
+  // Auto-play functionality - wrapped in useCallback to prevent recreation
+  const nextSlide = useCallback(() => {
+    setCurrentSlide((prev) => (prev === images.length - 1 ? 0 : prev + 1));
+  }, [images.length]);
+
+  const prevSlide = useCallback(() => {
+    setCurrentSlide((prev) => (prev === 0 ? images.length - 1 : prev - 1));
+  }, [images.length]);
+
   useEffect(() => {
     const timer = setInterval(() => {
       nextSlide();
     }, autoPlayInterval);
 
     return () => clearInterval(timer);
-  }, [currentSlide, autoPlayInterval]);
-
-  const nextSlide = () => {
-    setCurrentSlide((prev) => (prev === images.length - 1 ? 0 : prev + 1));
-  };
-
-  const prevSlide = () => {
-    setCurrentSlide((prev) => (prev === 0 ? images.length - 1 : prev - 1));
-  };
+  }, [nextSlide, autoPlayInterval]);
 
   return (
     <div className="relative w-full h-[calc(100vh-120px)] overflow-hidden">
@@ -105,4 +105,4 @@ const Carousel: React.FC<CarouselProps> = ({ images, autoPlayInterval = 5000 }) 
   );
 };
 
-export default Carousel; 
+export default Carousel;
