@@ -1,0 +1,349 @@
+{
+    "mainMenu": [
+        {
+            "label": "ENGAGEMENT RINGS",
+            "subcategories": [
+                {
+                    "title": "shop by style",
+                    "items": [
+                        {
+                            "label": "Accents",
+                            "url": "/engagement-rings/accents"
+                        },
+                        {
+                            "label": "Luxe",
+                            "url": "/engagement-rings/luxe"
+                        },
+                        {
+                            "label": "Inspired",
+                            "url": "/engagement-rings/Inspired"
+                        },
+                        {
+                            "label": "Three Stone",
+                            "url": "/engagement-rings/three-stone"
+                        },
+                        {
+                            "label": "Unique",
+                            "url": "/engagement-rings/unique"
+                        },
+                        {
+                            "label": "Testing",
+                            "url": "/engagement-rings/testing"
+                        },
+                        {
+                            "label": "Vintage",
+                            "url": "/engagement-rings/vintage"
+                        },
+                        {
+                            "label": "Halo",
+                            "url": "/engagement-rings/halo"
+                        }
+                    ]
+                },
+                {
+                    "title": "shop by metal",
+                    "items": [
+                        {
+                            "label": "Platinum",
+                            "url": "/engagement-rings/platinum"
+                        },
+                        {
+                            "label": "White Gold",
+                            "url": "/engagement-rings/white-gold"
+                        },
+                        {
+                            "label": "Yellow Gold",
+                            "url": "/engagement-rings/yellow-gold"
+                        },
+                        {
+                            "label": "Rose Gold",
+                            "url": "/engagement-rings/rose-gold"
+                        }
+                    ]
+                },
+                {
+                    "title": "shop by shape",
+                    "items": [
+                        {
+                            "label": "Round",
+                            "url": "/engagement-rings/round"
+                        },
+                        {
+                            "label": "Princess",
+                            "url": "/engagement-rings/princess"
+                        },
+                        {
+                            "label": "Emerald",
+                            "url": "/engagement-rings/emerald"
+                        },
+                        {
+                            "label": "Pear",
+                            "url": "/engagement-rings/pear"
+                        },
+                        {
+                            "label": "Radiant",
+                            "url": "/engagement-rings/radiant"
+                        }
+                    ]
+                },
+                {
+                    "title": "jwellery care",
+                    "items": [
+                        {
+                            "label": "Re-valuaction",
+                            "url": "/engagement-rings/revaluation"
+                        },
+                        {
+                            "label": "Life-Time Service",
+                            "url": "/engagement-rings/lifetime-service"
+                        },
+                        {
+                            "label": "How To Clean Your Jewellery",
+                            "url": "/engagement-rings/how-to-clean-your-jewellery"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "label": "Create Your Own",
+            "subcategories": []
+        },
+        {
+            "label": "Lifestyle Jewellery",
+            "subcategories": [
+                {
+                    "title": "education",
+                    "items": [
+                        {
+                            "label": "Precious Metal Guide"
+                        },
+                        {
+                            "label": "Engagement Ring Guide",
+                            "url": "/lifestyle/engagement-ring-guide"
+                        },
+                        {
+                            "label": "4 C's ",
+                            "url": "/lifestyle/4-cs"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "label": "Gents Jewellery",
+            "subcategories": []
+        }
+    ],
+    "productCard": [
+        {
+            "id": 1,
+            "title": "Abstract shirt",
+            "image": "/images/cards-image/fashion-recent-products-01.jpg",
+            "price": 1500,
+            "originalPrice": 2200,
+            "isOnSale": true,
+            "rating": 5,
+            "colors": [
+                "#e4c59e",
+                "#f4e2d8",
+                "#3d3d3d"
+            ]
+        },
+        {
+            "id": 2,
+            "title": "Cotton T-shirt",
+            "image": "/images/cards-image/fashion-recent-products-02.jpg",
+            "price": 1500,
+            "originalPrice": 2100,
+            "isOnSale": true,
+            "rating": 5,
+            "colors": [
+                "#d4d4d4",
+                "#fefefe",
+                "#1e1e1e"
+            ]
+        },
+        {
+            "id": 3,
+            "title": "Melton peacoat",
+            "image": "/images/cards-image/fashion-recent-products-03.jpg",
+            "price": 1700,
+            "originalPrice": 2000,
+            "isOnSale": true,
+            "rating": 5,
+            "colors": [
+                "#b4b09c",
+                "#e3e3e3",
+                "#707070"
+            ]
+        },
+        {
+            "id": 4,
+            "title": "Mockneck vest",
+            "image": "/images/cards-image/fashion-recent-products-04.jpg",
+            "price": 1500,
+            "originalPrice": 1500,
+            "isOnSale": false,
+            "rating": 5,
+            "colors": [
+                "#ffffff",
+                "#c8d6e5",
+                "#10ac84",
+                "#341f97"
+            ]
+        },
+        {
+            "id": 5,
+            "title": "Ottoman dress",
+            "image": "/images/cards-image/fashion-recent-products-05.jpg",
+            "price": 1500,
+            "originalPrice": 1500,
+            "isOnSale": false,
+            "rating": 5,
+            "colors": [
+                "#000000",
+                "#cfcfcf",
+                "#6e6e6e"
+            ]
+        },
+        {
+            "id": 6,
+            "title": "Embellished hoodie",
+            "image": "/images/cards-image/fashion-recent-products-06.jpg",
+            "price": 1700,
+            "originalPrice": 1700,
+            "isOnSale": false,
+            "rating": 5,
+            "colors": [
+                "#7d8f69",
+                "#2b2d42",
+                "#1e2022"
+            ]
+        },
+        {
+            "id": 7,
+            "title": "Letter motif",
+            "image": "/images/cards-image/fashion-recent-products-07.jpg",
+            "price": 1500,
+            "originalPrice": 1500,
+            "isOnSale": false,
+            "rating": 5,
+            "colors": [
+                "#222831",
+                "#c2c1c2",
+                "#c7f9cc",
+                "#22577a"
+            ]
+        },
+        {
+            "id": 8,
+            "title": "Knotted jersey",
+            "image": "/images/cards-image/fashion-recent-products-08.jpg",
+            "price": 1700,
+            "originalPrice": 2000,
+            "isOnSale": true,
+            "rating": 5,
+            "colors": [
+                "#e7dfdd",
+                "#dddddd"
+            ]
+        },
+        {
+            "id": 9,
+            "title": "Cropped Velour",
+            "image": "/images/cards-image/fashion-recent-products-09.jpg",
+            "price": 1500,
+            "originalPrice": 1500,
+            "isOnSale": false,
+            "rating": 5,
+            "colors": [
+                "#1a1a2e",
+                "#e94560",
+                "#f6f5f5",
+                "#002b5b"
+            ]
+        },
+        {
+            "id": 10,
+            "title": "Denim Trucker",
+            "image": "/images/cards-image/fashion-recent-products-10.jpg",
+            "price": 1500,
+            "originalPrice": 1500,
+            "isOnSale": false,
+            "rating": 5,
+            "colors": [
+                "#006d77",
+                "#b2f7ef"
+            ]
+        }
+    ],
+    "blogPosts": [
+        {
+            "id": 1,
+            "image": "/images/blog_image/demo-fashion-blog-img-01.jpg",
+            "category": "FASHION",
+            "title": "I design to make women feel confident and fashion.",
+            "date": "09 AUGUST 2022",
+            "author": "ALEXIE RECHARDS"
+        },
+        {
+            "id": 2,
+            "image": "/images/blog_image/demo-fashion-blog-img-02.jpg",
+            "category": "FASHION",
+            "title": "Everything I know about midi skirts and how to wear.",
+            "date": "09 AUGUST 2022",
+            "author": "ALEXIE RECHARDS"
+        },
+        {
+            "id": 3,
+            "image": "/images/blog_image/demo-fashion-blog-img-03.jpg",
+            "category": "FASHION",
+            "title": "A designer is only as good as the star who wears.",
+            "date": "09 AUGUST 2022",
+            "author": "ALEXIE RECHARDS"
+        }
+    ],
+    "instagramPhotos": [
+        {
+            "id": 1,
+            "image": "/images/insta_slider_image/insta_slider_01.jpg",
+            "alt": "Instagram post 1"
+        },
+        {
+            "id": 2,
+            "image": "/images/insta_slider_image/insta_slider_02.jpg",
+            "alt": "Instagram post 2"
+        },
+        {
+            "id": 3,
+            "image": "/images/insta_slider_image/insta_slider_03.jpg",
+            "alt": "Instagram post 3"
+        },
+        {
+            "id": 4,
+            "image": "/images/insta_slider_image/insta_slider_04.jpg",
+            "alt": "Instagram post 4"
+        },
+        {
+            "id": 5,
+            "image": "/images/insta_slider_image/insta_slider_05.jpg",
+            "alt": "Instagram post 5"
+        },
+        {
+            "id": 6,
+            "image": "/images/insta_slider_image/insta_slider_06.jpg",
+            "alt": "Instagram post 6"
+        },
+        {
+            "id": 7,
+            "image": "/images/insta_slider_image/insta_slider_07.jpg",
+            "alt": "Instagram post 7"
+        },
+        {
+            "id": 8,
+            "image": "/images/insta_slider_image/insta_slider_08.jpg",
+            "alt": "Instagram post 8"
+        }
+    ]
+}
